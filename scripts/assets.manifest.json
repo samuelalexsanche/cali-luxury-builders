@@ -1,0 +1,412 @@
+{
+  "_comment": "Mapa origen -> destino de las fotos del sitio. El origen es el CDN donde el cliente ya tiene alojadas sus propias fotos de obra (bc-user-uploads.brandcrowd.com, la biblioteca de medios de su sitio anterior). Corre `npm run assets:fetch` para descargarlas y convertirlas a WebP.",
+  "_source": "https://caliluxurybuilders.com (biblioteca de medios del sitio anterior)",
+  "_note": "Las 63 fotos de projects/ son obra real de Cali Luxury Builders, curadas de una biblioteca de 213. El sitio anterior solo mostraba 3 imagenes de stock etiquetadas 'Future project'.",
+  "assets": [
+    {
+      "to": "public/images/projects/foundation-forms-aerial.webp",
+      "from": "https://bc-user-uploads.brandcrowd.com/public/media-Production/cb3df6c8-5ef3-497d-8d61-b616e5f79ea1/157049c2-ca0b-40ef-a0ad-a0466fa045a2",
+      "width": 1600,
+      "_source_index": 24
+    },
+    {
+      "to": "public/images/projects/foundation-layout-aerial.webp",
+      "from": "https://bc-user-uploads.brandcrowd.com/public/media-Production/cb3df6c8-5ef3-497d-8d61-b616e5f79ea1/4d964640-57be-47cc-8682-f9c68062fe37",
+      "width": 1600,
+      "_source_index": 68
+    },
+    {
+      "to": "public/images/projects/foundation-grid-aerial.webp",
+      "from": "https://bc-user-uploads.brandcrowd.com/public/media-Production/cb3df6c8-5ef3-497d-8d61-b616e5f79ea1/848fde0d-93e8-4f2e-ab11-1a5566001ab1",
+      "width": 1600,
+      "_source_index": 118
+    },
+    {
+      "to": "public/images/projects/foundation-walls-aerial.webp",
+      "from": "https://bc-user-uploads.brandcrowd.com/public/media-Production/cb3df6c8-5ef3-497d-8d61-b616e5f79ea1/88cdb0c1-9021-44e9-8015-a46228970986",
+      "width": 1600,
+      "_source_index": 123
+    },
+    {
+      "to": "public/images/projects/slab-rebar-forms.webp",
+      "from": "https://bc-user-uploads.brandcrowd.com/public/media-Production/cb3df6c8-5ef3-497d-8d61-b616e5f79ea1/09b9f7db-31e6-4764-a215-6ef2de564f42",
+      "width": 1600,
+      "_source_index": 10
+    },
+    {
+      "to": "public/images/projects/rebar-mat-crew.webp",
+      "from": "https://bc-user-uploads.brandcrowd.com/public/media-Production/cb3df6c8-5ef3-497d-8d61-b616e5f79ea1/6064c4ab-6341-45df-933e-0b424ea2ff83",
+      "width": 1600,
+      "_source_index": 85
+    },
+    {
+      "to": "public/images/projects/slab-pour-fresh.webp",
+      "from": "https://bc-user-uploads.brandcrowd.com/public/media-Production/cb3df6c8-5ef3-497d-8d61-b616e5f79ea1/c842f23d-26c2-4f30-acd9-e3a025d50f9d",
+      "width": 1600,
+      "_source_index": 167
+    },
+    {
+      "to": "public/images/projects/footing-forms-worker.webp",
+      "from": "https://bc-user-uploads.brandcrowd.com/public/media-Production/cb3df6c8-5ef3-497d-8d61-b616e5f79ea1/e3874a1e-8916-4cff-b3d5-387446961cd3",
+      "width": 1600,
+      "_source_index": 190
+    },
+    {
+      "to": "public/images/projects/footing-forms-wide.webp",
+      "from": "https://bc-user-uploads.brandcrowd.com/public/media-Production/cb3df6c8-5ef3-497d-8d61-b616e5f79ea1/2324819d-5088-41e8-bad9-f13b13ce3783",
+      "width": 1600,
+      "_source_index": 40
+    },
+    {
+      "to": "public/images/projects/site-survey-transit.webp",
+      "from": "https://bc-user-uploads.brandcrowd.com/public/media-Production/cb3df6c8-5ef3-497d-8d61-b616e5f79ea1/65cc12cc-3c7b-4e00-8ea3-8ad77c387fd5",
+      "width": 1600,
+      "_source_index": 89
+    },
+    {
+      "to": "public/images/projects/site-crew-equipment.webp",
+      "from": "https://bc-user-uploads.brandcrowd.com/public/media-Production/cb3df6c8-5ef3-497d-8d61-b616e5f79ea1/fd10d623-1b66-43ae-ab97-0bdbfa3f54bf",
+      "width": 1600,
+      "_source_index": 210
+    },
+    {
+      "to": "public/images/projects/framing-house-trusses.webp",
+      "from": "https://bc-user-uploads.brandcrowd.com/public/media-Production/cb3df6c8-5ef3-497d-8d61-b616e5f79ea1/2c6b7ad8-3b9e-4b0d-bea9-4659b451ebd3",
+      "width": 1600,
+      "_source_index": 45
+    },
+    {
+      "to": "public/images/projects/framing-two-story.webp",
+      "from": "https://bc-user-uploads.brandcrowd.com/public/media-Production/cb3df6c8-5ef3-497d-8d61-b616e5f79ea1/7218e301-56a4-49f9-ae47-990d806c494d",
+      "width": 1600,
+      "_source_index": 103
+    },
+    {
+      "to": "public/images/projects/framing-wide-site.webp",
+      "from": "https://bc-user-uploads.brandcrowd.com/public/media-Production/cb3df6c8-5ef3-497d-8d61-b616e5f79ea1/97a38c10-65b5-40ac-99a1-e853e80f261c",
+      "width": 1600,
+      "_source_index": 133
+    },
+    {
+      "to": "public/images/projects/roof-sheathing-crew.webp",
+      "from": "https://bc-user-uploads.brandcrowd.com/public/media-Production/cb3df6c8-5ef3-497d-8d61-b616e5f79ea1/5493fb69-0b4d-4c62-a8c8-7daa878e5143",
+      "width": 1600,
+      "_source_index": 77
+    },
+    {
+      "to": "public/images/projects/framing-sheathed-corner.webp",
+      "from": "https://bc-user-uploads.brandcrowd.com/public/media-Production/cb3df6c8-5ef3-497d-8d61-b616e5f79ea1/599cf101-5640-4138-91ab-fc935c878180",
+      "width": 1600,
+      "_source_index": 80
+    },
+    {
+      "to": "public/images/projects/framing-walls-laid.webp",
+      "from": "https://bc-user-uploads.brandcrowd.com/public/media-Production/cb3df6c8-5ef3-497d-8d61-b616e5f79ea1/89532be3-cf78-49c6-ab9b-6080b5a17f38",
+      "width": 1600,
+      "_source_index": 125
+    },
+    {
+      "to": "public/images/projects/framing-openings.webp",
+      "from": "https://bc-user-uploads.brandcrowd.com/public/media-Production/cb3df6c8-5ef3-497d-8d61-b616e5f79ea1/eb15ca79-061a-4c11-9db9-4b2bc60dc713",
+      "width": 1600,
+      "_source_index": 197
+    },
+    {
+      "to": "public/images/projects/interior-gut-framing.webp",
+      "from": "https://bc-user-uploads.brandcrowd.com/public/media-Production/cb3df6c8-5ef3-497d-8d61-b616e5f79ea1/6661f162-90bf-444d-b819-99a56b6c412a",
+      "width": 1600,
+      "_source_index": 90
+    },
+    {
+      "to": "public/images/projects/framing-interior-remodel.webp",
+      "from": "https://bc-user-uploads.brandcrowd.com/public/media-Production/cb3df6c8-5ef3-497d-8d61-b616e5f79ea1/45edff8f-f5f1-449a-b42f-37dc641dc81c",
+      "width": 1600,
+      "_source_index": 63
+    },
+    {
+      "to": "public/images/projects/framing-mep-rough.webp",
+      "from": "https://bc-user-uploads.brandcrowd.com/public/media-Production/cb3df6c8-5ef3-497d-8d61-b616e5f79ea1/b66b8136-6a24-4e57-b37d-c10a5a9cf9ee",
+      "width": 1600,
+      "_source_index": 152
+    },
+    {
+      "to": "public/images/projects/stucco-application-ladder.webp",
+      "from": "https://bc-user-uploads.brandcrowd.com/public/media-Production/cb3df6c8-5ef3-497d-8d61-b616e5f79ea1/656bcba6-e7ad-4c71-ae81-e30f403b3187",
+      "width": 1600,
+      "_source_index": 87
+    },
+    {
+      "to": "public/images/projects/stucco-brown-coat.webp",
+      "from": "https://bc-user-uploads.brandcrowd.com/public/media-Production/cb3df6c8-5ef3-497d-8d61-b616e5f79ea1/fdd75ccd-379f-49ba-8a79-b729d6fdc4c2",
+      "width": 1600,
+      "_source_index": 211
+    },
+    {
+      "to": "public/images/projects/roofing-install-crew.webp",
+      "from": "https://bc-user-uploads.brandcrowd.com/public/media-Production/cb3df6c8-5ef3-497d-8d61-b616e5f79ea1/f65a5f97-7351-409d-83e8-055f9d63376d",
+      "width": 1600,
+      "_source_index": 206
+    },
+    {
+      "to": "public/images/projects/stucco-lath-wrap.webp",
+      "from": "https://bc-user-uploads.brandcrowd.com/public/media-Production/cb3df6c8-5ef3-497d-8d61-b616e5f79ea1/f00d3197-c644-4353-9961-3e8b8ec3f804",
+      "width": 1600,
+      "_source_index": 202
+    },
+    {
+      "to": "public/images/projects/roof-shingles-complete.webp",
+      "from": "https://bc-user-uploads.brandcrowd.com/public/media-Production/cb3df6c8-5ef3-497d-8d61-b616e5f79ea1/dd0201ff-1c1e-4085-a46c-97186a957277",
+      "width": 1600,
+      "_source_index": 186
+    },
+    {
+      "to": "public/images/projects/roof-shingles-detail.webp",
+      "from": "https://bc-user-uploads.brandcrowd.com/public/media-Production/cb3df6c8-5ef3-497d-8d61-b616e5f79ea1/1412292a-1e80-4de6-b1c3-8af4e23b7214",
+      "width": 1600,
+      "_source_index": 20
+    },
+    {
+      "to": "public/images/projects/stucco-exterior-finished.webp",
+      "from": "https://bc-user-uploads.brandcrowd.com/public/media-Production/cb3df6c8-5ef3-497d-8d61-b616e5f79ea1/867e5173-3d14-45e4-a1ad-fdfd9bb032c6",
+      "width": 1600,
+      "_source_index": 121
+    },
+    {
+      "to": "public/images/projects/stucco-exterior-corner.webp",
+      "from": "https://bc-user-uploads.brandcrowd.com/public/media-Production/cb3df6c8-5ef3-497d-8d61-b616e5f79ea1/d41082ce-9c9d-4640-aa1c-3f45a9a7548c",
+      "width": 1600,
+      "_source_index": 175
+    },
+    {
+      "to": "public/images/projects/kitchen-white-finished.webp",
+      "from": "https://bc-user-uploads.brandcrowd.com/public/media-Production/cb3df6c8-5ef3-497d-8d61-b616e5f79ea1/37c3fc32-2bce-457c-84b6-28f23b659dde",
+      "width": 1600,
+      "_source_index": 52
+    },
+    {
+      "to": "public/images/projects/kitchen-wood-island.webp",
+      "from": "https://bc-user-uploads.brandcrowd.com/public/media-Production/cb3df6c8-5ef3-497d-8d61-b616e5f79ea1/9ef22258-bfda-4c80-8f9e-c2c4c7b45f16",
+      "width": 1600,
+      "_source_index": 136
+    },
+    {
+      "to": "public/images/projects/interior-vaulted-finished.webp",
+      "from": "https://bc-user-uploads.brandcrowd.com/public/media-Production/cb3df6c8-5ef3-497d-8d61-b616e5f79ea1/a67aeddd-8d88-4b5e-91f1-ba481cb992cb",
+      "width": 1600,
+      "_source_index": 141
+    },
+    {
+      "to": "public/images/projects/kitchen-white-counter.webp",
+      "from": "https://bc-user-uploads.brandcrowd.com/public/media-Production/cb3df6c8-5ef3-497d-8d61-b616e5f79ea1/44375eee-413f-42b1-85e8-f23bdb4d4bab",
+      "width": 1600,
+      "_source_index": 62
+    },
+    {
+      "to": "public/images/projects/interior-finish-stage.webp",
+      "from": "https://bc-user-uploads.brandcrowd.com/public/media-Production/cb3df6c8-5ef3-497d-8d61-b616e5f79ea1/66f30072-b574-4140-abf0-c6aa7c475d82",
+      "width": 1600,
+      "_source_index": 91
+    },
+    {
+      "to": "public/images/projects/hallway-finished.webp",
+      "from": "https://bc-user-uploads.brandcrowd.com/public/media-Production/cb3df6c8-5ef3-497d-8d61-b616e5f79ea1/5055bc7e-84ee-439d-9a4f-8a04afcd753a",
+      "width": 1600,
+      "_source_index": 73
+    },
+    {
+      "to": "public/images/projects/bathroom-finished-vanity.webp",
+      "from": "https://bc-user-uploads.brandcrowd.com/public/media-Production/cb3df6c8-5ef3-497d-8d61-b616e5f79ea1/8f83c8ce-fbe3-47f8-aa07-60afd6d40a2d",
+      "width": 1600,
+      "_source_index": 128
+    },
+    {
+      "to": "public/images/projects/bathroom-finished-tile.webp",
+      "from": "https://bc-user-uploads.brandcrowd.com/public/media-Production/cb3df6c8-5ef3-497d-8d61-b616e5f79ea1/f133f6c5-1744-48f0-b49f-0b6cb57ea83e",
+      "width": 1600,
+      "_source_index": 203
+    },
+    {
+      "to": "public/images/projects/adu-detached-finished.webp",
+      "from": "https://bc-user-uploads.brandcrowd.com/public/media-Production/cb3df6c8-5ef3-497d-8d61-b616e5f79ea1/33185795-fe28-4805-80b1-42ccfcabd468",
+      "width": 1600,
+      "_source_index": 50
+    },
+    {
+      "to": "public/images/projects/adu-stucco-walkway.webp",
+      "from": "https://bc-user-uploads.brandcrowd.com/public/media-Production/cb3df6c8-5ef3-497d-8d61-b616e5f79ea1/6e9b0e61-62d1-46bc-9e55-4bf5a82520d4",
+      "width": 1600,
+      "_source_index": 100
+    },
+    {
+      "to": "public/images/projects/adu-gray-stucco.webp",
+      "from": "https://bc-user-uploads.brandcrowd.com/public/media-Production/cb3df6c8-5ef3-497d-8d61-b616e5f79ea1/9109713c-5233-4516-9810-a97286f6ec57",
+      "width": 1600,
+      "_source_index": 130
+    },
+    {
+      "to": "public/images/projects/adu-brown-stucco.webp",
+      "from": "https://bc-user-uploads.brandcrowd.com/public/media-Production/cb3df6c8-5ef3-497d-8d61-b616e5f79ea1/e89fa53f-378d-4f30-844c-6cf882e0fe41",
+      "width": 1600,
+      "_source_index": 194
+    },
+    {
+      "to": "public/images/projects/adu-corner-finished.webp",
+      "from": "https://bc-user-uploads.brandcrowd.com/public/media-Production/cb3df6c8-5ef3-497d-8d61-b616e5f79ea1/ee328a5d-9c44-4ab8-84ff-3508d959e94a",
+      "width": 1600,
+      "_source_index": 200
+    },
+    {
+      "to": "public/images/projects/adu-entry-finished.webp",
+      "from": "https://bc-user-uploads.brandcrowd.com/public/media-Production/cb3df6c8-5ef3-497d-8d61-b616e5f79ea1/f4e60df2-64ab-4950-914e-495c5dc77d87",
+      "width": 1600,
+      "_source_index": 205
+    },
+    {
+      "to": "public/images/projects/casita-stone-veneer.webp",
+      "from": "https://bc-user-uploads.brandcrowd.com/public/media-Production/cb3df6c8-5ef3-497d-8d61-b616e5f79ea1/5bbb7f9a-a371-49e9-b491-0cc1d0cdcff1",
+      "width": 1600,
+      "_source_index": 82
+    },
+    {
+      "to": "public/images/projects/commercial-shop-open.webp",
+      "from": "https://bc-user-uploads.brandcrowd.com/public/media-Production/cb3df6c8-5ef3-497d-8d61-b616e5f79ea1/edf87f9c-e14a-409d-af8f-26042f37fa74",
+      "width": 1600,
+      "_source_index": 199
+    },
+    {
+      "to": "public/images/projects/commercial-counter-finished.webp",
+      "from": "https://bc-user-uploads.brandcrowd.com/public/media-Production/cb3df6c8-5ef3-497d-8d61-b616e5f79ea1/28d97ecc-5809-40f9-a4ea-e921eb88385f",
+      "width": 1600,
+      "_source_index": 42
+    },
+    {
+      "to": "public/images/projects/commercial-wall-graphics.webp",
+      "from": "https://bc-user-uploads.brandcrowd.com/public/media-Production/cb3df6c8-5ef3-497d-8d61-b616e5f79ea1/96b32348-753c-4b64-8d68-af1b5ce2f0fa",
+      "width": 1600,
+      "_source_index": 132
+    },
+    {
+      "to": "public/images/projects/commercial-casework.webp",
+      "from": "https://bc-user-uploads.brandcrowd.com/public/media-Production/cb3df6c8-5ef3-497d-8d61-b616e5f79ea1/8cd5d50c-7502-4a50-a4d4-bba6e99782b7",
+      "width": 1600,
+      "_source_index": 126
+    },
+    {
+      "to": "public/images/projects/commercial-finish-stage.webp",
+      "from": "https://bc-user-uploads.brandcrowd.com/public/media-Production/cb3df6c8-5ef3-497d-8d61-b616e5f79ea1/ac8a03d7-0b12-43c8-b7a3-e77afa51eead",
+      "width": 1600,
+      "_source_index": 145
+    },
+    {
+      "to": "public/images/projects/commercial-ceiling-grid.webp",
+      "from": "https://bc-user-uploads.brandcrowd.com/public/media-Production/cb3df6c8-5ef3-497d-8d61-b616e5f79ea1/d557c7ea-d662-41c6-ab7b-8b78bddf3e46",
+      "width": 1600,
+      "_source_index": 176
+    },
+    {
+      "to": "public/images/projects/commercial-rough-stage.webp",
+      "from": "https://bc-user-uploads.brandcrowd.com/public/media-Production/cb3df6c8-5ef3-497d-8d61-b616e5f79ea1/f9849e20-74a3-4855-b562-937c211997f0",
+      "width": 1600,
+      "_source_index": 209
+    },
+    {
+      "to": "public/images/projects/commercial-interior-progress.webp",
+      "from": "https://bc-user-uploads.brandcrowd.com/public/media-Production/cb3df6c8-5ef3-497d-8d61-b616e5f79ea1/fe6ea0d9-b1db-48d0-b67f-ed69e8287fe3",
+      "width": 1600,
+      "_source_index": 212
+    },
+    {
+      "to": "public/images/projects/concrete-patio-scored.webp",
+      "from": "https://bc-user-uploads.brandcrowd.com/public/media-Production/cb3df6c8-5ef3-497d-8d61-b616e5f79ea1/5417013d-66de-4756-ae94-c35bf3f64f37",
+      "width": 1600,
+      "_source_index": 76
+    },
+    {
+      "to": "public/images/projects/patio-cover-stone.webp",
+      "from": "https://bc-user-uploads.brandcrowd.com/public/media-Production/cb3df6c8-5ef3-497d-8d61-b616e5f79ea1/b12cf59c-1722-4b11-8958-6c889d675002",
+      "width": 1600,
+      "_source_index": 148
+    },
+    {
+      "to": "public/images/projects/driveway-gate-wood.webp",
+      "from": "https://bc-user-uploads.brandcrowd.com/public/media-Production/cb3df6c8-5ef3-497d-8d61-b616e5f79ea1/c77ec611-ee63-4abc-a5dd-afd71ee281e1",
+      "width": 1600,
+      "_source_index": 165
+    },
+    {
+      "to": "public/images/projects/concrete-pour-crew.webp",
+      "from": "https://bc-user-uploads.brandcrowd.com/public/media-Production/cb3df6c8-5ef3-497d-8d61-b616e5f79ea1/51c7eafc-615b-424d-a6f1-b9ad3126afc6",
+      "width": 1600,
+      "_source_index": 75
+    },
+    {
+      "to": "public/images/projects/concrete-walkway-finish.webp",
+      "from": "https://bc-user-uploads.brandcrowd.com/public/media-Production/cb3df6c8-5ef3-497d-8d61-b616e5f79ea1/75ab185c-80ce-4c83-95c7-2b8adcba613b",
+      "width": 1600,
+      "_source_index": 110
+    },
+    {
+      "to": "public/images/projects/concrete-slab-finish-crew.webp",
+      "from": "https://bc-user-uploads.brandcrowd.com/public/media-Production/cb3df6c8-5ef3-497d-8d61-b616e5f79ea1/bab5dbc0-ba4c-420d-a4a5-88e560841170",
+      "width": 1600,
+      "_source_index": 159
+    },
+    {
+      "to": "public/images/projects/outdoor-living-finished.webp",
+      "from": "https://bc-user-uploads.brandcrowd.com/public/media-Production/cb3df6c8-5ef3-497d-8d61-b616e5f79ea1/6dc08261-f5c0-4a2a-b5e4-e742b582bf08",
+      "width": 1600,
+      "_source_index": 99
+    },
+    {
+      "to": "public/images/projects/wood-gate-finished.webp",
+      "from": "https://bc-user-uploads.brandcrowd.com/public/media-Production/cb3df6c8-5ef3-497d-8d61-b616e5f79ea1/17ca69e7-4d49-474e-82eb-19350c4f26ad",
+      "width": 1600,
+      "_source_index": 28
+    },
+    {
+      "to": "public/images/projects/retaining-wall-block.webp",
+      "from": "https://bc-user-uploads.brandcrowd.com/public/media-Production/cb3df6c8-5ef3-497d-8d61-b616e5f79ea1/1c8e96b8-988b-4607-804d-750cb1a6cbd8",
+      "width": 1600,
+      "_source_index": 32
+    },
+    {
+      "to": "public/images/projects/gate-wall-landscape.webp",
+      "from": "https://bc-user-uploads.brandcrowd.com/public/media-Production/cb3df6c8-5ef3-497d-8d61-b616e5f79ea1/7fcfcd2c-8f5c-454c-8477-9fd85463b768",
+      "width": 1600,
+      "_source_index": 114
+    },
+    {
+      "to": "public/images/projects/driveway-concrete-wide.webp",
+      "from": "https://bc-user-uploads.brandcrowd.com/public/media-Production/cb3df6c8-5ef3-497d-8d61-b616e5f79ea1/9987a336-4af3-483b-bd97-fd753644b039",
+      "width": 1600,
+      "_source_index": 134
+    },
+    {
+      "to": "public/images/hero/jobsite.webp",
+      "from": "https://bc-user-uploads.brandcrowd.com/public/media-Production/cb3df6c8-5ef3-497d-8d61-b616e5f79ea1/ebaa5c64-d73f-4720-b5b6-9f226ec74200",
+      "width": 2000,
+      "_source_index": 198
+    },
+    {
+      "to": "public/images/services/repairs.webp",
+      "from": "https://bc-user-uploads.brandcrowd.com/public/media-Production/cb3df6c8-5ef3-497d-8d61-b616e5f79ea1/b75e4ceb-9a74-4892-84ce-922501d9d022",
+      "width": 2000,
+      "_source_index": 154
+    },
+    {
+      "to": "public/images/brand/og-source.webp",
+      "from": "https://bc-user-uploads.brandcrowd.com/public/media-Production/cb3df6c8-5ef3-497d-8d61-b616e5f79ea1/59dc49ba-05c9-4ff5-bf86-57954502e88c",
+      "width": 2000,
+      "_source_index": 81
+    }
+  ],
+  "derived": [
+    {
+      "to": "public/images/brand/og-default.jpg",
+      "from": "public/images/brand/og-source.webp",
+      "width": 1200,
+      "height": 630,
+      "_why": "Tarjeta para redes. Recorte 1200x630 de una foto real de casa terminada."
+    }
+  ]
+}

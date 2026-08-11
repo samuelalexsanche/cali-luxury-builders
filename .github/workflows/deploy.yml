@@ -1,0 +1,71 @@
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  # Permite lanzar el deploy a mano desde la pestaña Actions
+  workflow_dispatch:
+
+# Permisos minimos que necesita el deploy oficial de Pages
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# Si llegan dos pushes seguidos, cancela el deploy viejo en vez de encimarlos
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install
+        run: npm ci
+
+      - name: Detect base path
+        id: base
+        # Si el repo se llama <usuario>.github.io o hay CNAME, el sitio vive
+        # en la raiz y basePath debe quedar vacio. Si no, vive en /<repo>.
+        run: |
+          if [ -f "public/CNAME" ] || [[ "${{ github.repository }}" == *".github.io" ]]; then
+            echo "path=" >> "$GITHUB_OUTPUT"
+          else
+            echo "path=/${GITHUB_REPOSITORY#*/}" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Build
+        env:
+          NEXT_PUBLIC_BASE_PATH: ${{ steps.base.outputs.path }}
+          # Sin dominio propio, la URL canonica es la de GitHub Pages. Cuando
+          # se apunte el DNS, define la variable SITE_URL en el repo
+          # (Settings -> Secrets and variables -> Actions -> Variables).
+          # Solo el origen, sin basePath: absoluteUrl() ya concatena el
+          # basePath. Si lo incluyes aqui, los canonical salen duplicados.
+          NEXT_PUBLIC_SITE_URL: ${{ vars.SITE_URL || format('https://{0}.github.io', github.repository_owner) }}
+          CUSTOM_DOMAIN: ${{ vars.CUSTOM_DOMAIN }}
+        run: npm run build
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: out
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
